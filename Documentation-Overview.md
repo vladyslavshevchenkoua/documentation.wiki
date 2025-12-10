@@ -45,4 +45,6 @@ This document outlines key modules, platform components, integration layers, and
 👉 **[View the full document](https://github.com/vladyslavshevchenkoua/documentation/wiki/Casino-System-%E2%80%90-Low-Level-Diagram-%E2%80%90-Complete-Flow-Documentation)** 
 
 
+### 2. Centralized Audit System
 
+Coming soon...
