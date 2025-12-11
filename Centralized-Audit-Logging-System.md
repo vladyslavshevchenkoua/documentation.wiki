@@ -281,7 +281,7 @@ enum ActorType {
                                                                     └─────────────────┘
 ```
 
-### Option 3: Kafka + PostgreSQL/TimescaleDB (ACID Compliance)
+### Option 3: Kafka + PostgreSQL/TimescaleDB (ACID Compliance) ***(SELECTED)***
 
 **Architecture:**
 - Apache Kafka for event streaming and buffering
@@ -335,6 +335,11 @@ enum ActorType {
                                                                     │  Query Engine   │
                                                                     └─────────────────┘
 ```
+
+**Component Architecture Diagram:**
+
+<img width="965" height="637" alt="image" src="https://github.com/user-attachments/assets/4e936167-52fc-40b7-bd65-9690e2fd55d0" />
+
 
 ## Options Comparison / Cost Analysis
 
