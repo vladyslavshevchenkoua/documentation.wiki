@@ -1,6 +1,6 @@
 ## Component Diagram
 
-<img width="1710" height="1447" alt="casino-architecture drawio" src="https://github.com/user-attachments/assets/8d6798a2-af99-428d-9a6b-86076cda2a1e" />
+![Casino-Architecture-Design-HLD](https://github.com/user-attachments/assets/fd41385c-775e-4eff-8d8f-57bfb140b6dd)
 
 ## Architecture Principles
 
