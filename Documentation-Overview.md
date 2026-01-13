@@ -47,4 +47,13 @@ This document outlines key modules, platform components, integration layers, and
 
 ### 2. Centralized Audit System
 
-Coming soon...
+1. High-level component diagram. 
+    - Event-Driven Communication
+    - Outbox Pattern for at least once delivery guarantees 
+    - Event Sourcing and CQRS
+    - Sync/Async communication via HTTP and Spring WebFlux
+    - PostgreSQL with TimescaleDB extension 
+
+👉 **[View the full document](https://github.com/vladyslavshevchenkoua/documentation/wiki/Centralized-Audit-Logging-System)** 
+
+2. System-Service Design (Coming soon...)
